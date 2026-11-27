@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../M1L6"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "M2L3"
+	}
+}
